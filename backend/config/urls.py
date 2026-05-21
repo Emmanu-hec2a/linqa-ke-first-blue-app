@@ -1,0 +1,23 @@
+from django.contrib import admin
+from django.urls import path, include
+from django.conf import settings
+from django.conf.urls.static import static
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+
+    # API Routes
+    path('api/auth/', include('apps.users.urls.auth')),
+    path('api/users/', include('apps.users.urls.users')),
+    path('api/conversations/', include('apps.chats.urls')),
+    path('api/marketplace/', include('apps.marketplace.urls')),
+    path('api/neighborhood/', include('apps.neighborhood.urls')),
+    path('api/chamas/', include('apps.chamas.urls')),
+    path('api/payments/', include('apps.payments.urls')),
+    path('api/stories/', include('apps.stories.urls')),
+    path('api/calls/', include('apps.calls.urls')),
+]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

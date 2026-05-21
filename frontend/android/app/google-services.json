@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "127959674139",
+    "project_id": "zello-254e",
+    "storage_bucket": "zello-254e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127959674139:android:a896456f83a579ca8537be",
+        "android_client_info": {
+          "package_name": "com.mazungumzo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzXsmi-mO746rDyG5hr4eiN2sAo9Rn9xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
